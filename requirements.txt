@@ -1,0 +1,5 @@
+pywin32
+langchain-gigachat
+chardet
+pythoncom
+tkinter
